@@ -23,7 +23,7 @@ Planned releases
 * Bug fixes
 * Bug fixes for Liberia
 
-### OpenHIM 0.3
+### OpenHIM 0.3 - ETA: early October 2014
 
 * Generate daily/weekly summary reports
 * Implement mediator plugin architecure
