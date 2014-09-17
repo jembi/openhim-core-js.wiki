@@ -1,6 +1,3 @@
-OpenHIM-core Roadmap
-====================
-
 Current Release
 ---------------
 
