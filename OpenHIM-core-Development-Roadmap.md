@@ -29,7 +29,7 @@ Planned releases
 * Implement mediator plugin architecure
 * Bug fixes
 
-### OpenHIM 0.4
+### OpenHIM 0.4 - ETA: TBD
 
 * Add visualizer API
 * Allow the use of a statsd metrics service
