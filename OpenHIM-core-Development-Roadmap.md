@@ -13,7 +13,7 @@ Current Release
 Planned releases
 ----------------
 
-### OpenHIM 0.2
+### OpenHIM 0.2 - ETA: any day now!
 
 * Add channel metrics API
 * Add dashboard metrics API
