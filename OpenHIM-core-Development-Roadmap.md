@@ -13,7 +13,7 @@ Current Release
 Planned releases
 ----------------
 
-### OpenHIM 0.2 - ETA: any day now!
+### OpenHIM 0.2.x - ETA: any day now!
 
 * Add channel metrics API
 * Add dashboard metrics API
@@ -23,16 +23,20 @@ Planned releases
 * Bug fixes
 * Bug fixes for Liberia
 
-### OpenHIM 0.3 - ETA: early October 2014
+### OpenHIM 1.0.x - ETA: early October 2014
 
 * Generate daily/weekly summary reports
-* Implement mediator plugin architecure
+* Implement mediator plugin architecture
+* Secure the API
 * Bug fixes
 
-### OpenHIM 0.4 - ETA: TBD
+### OpenHIM 1.1.x - ETA: TBD
 
 * Add visualizer API
 * Allow the use of a statsd metrics service
+* New user registration email
+* Restrict who can view request and response body
+* Should we support async routes?
 * Bug fixes
 
 Prior releases
