@@ -1,0 +1,78 @@
+OpenHIM mediators are separate services that run independently to the OpenHIM and perform additional mediation tasks for a particular use case. The common tasks within a mediator are as follows:
+
+* Message format adaptation - this is the transformation of messages received in a certain format into another format (eg. HL7 v2 to HL7 v3 or MHD to XDS.b).
+* Message orchestration - this is the execution of a business function that may need to call out to other service endpoint on oother system. (eg. Enriching a message with a client's unique identifier retrieved from a client registry).
+
+Mediator MUST communicate with the OpenHIM-core in a particular way. There are 3 different types of communication that a mediator can have with the OpenHIM-core. These are described in the sections below.
+
+Mediator registration
+=====================
+
+A mediator MUST register itself with the OpenHIM core each time it starts up. The registration process informs the OpenHIM core of some useful details:
+
+* An identifier and name to associate with the OpenHIM-core
+* The hostname or IP address of the mediator
+* Default channel configuration that should be applied to the OpenHIM-core that the mediator needs
+* The endpoints that the mediator exposes that the OpenHIM can contact it on.
+
+In order to register itself a mediator MUST send an API request to the OpenHIM-core with the following format:
+
+`POST http://<openhim-core_host>:<api_port>/mediators`
+
+with a body contain the following sample structure:
+
+```
+{
+    uuid: "<a UUID>", // A unique identifier to identify the mediator, this identifier should always stay the same even if the mediator changes
+    version: "", // the version of the mediator, if this is incremented the OpenHIM-core will update the channel configuration - expects a semver string
+    name: "", // a human readable name for the mediator
+    defaultChannelConfig: [ // (optional) an array of default channels to add for this mediator
+        { ... }, // a channel object as defined by the OpenHIM-core
+        { ... }
+    ],
+    endpoints: [ // (A minimum of 1 endpoint must be defined) an array of endpoints that the mediator can be contacted on
+        { ... }, // a route object as defined by OpenHIM-core - https://github.com/jembi/openhim-core-js/blob/master/src/model/channels.coffee#L5-L15
+        { ... }
+    ]
+}
+```
+
+The OpenHIM-core SHALL respond with a HTTP status of 201 if the mediator registration was successful.
+The OpenHIM-core SHALL respond with an appropriate 4xx status if the mediator registration could not be completed due to a bad request.
+The OpenHIM-core SHALL respond with an appropriate 5xx status if the mediator registration could not be completed due to server error in the OpenHIM-core.
+
+Return transaction metadata
+===========================
+
+A mediator SHOULD return a structured object that indicates the response that should be returned to the user as well as metadata about the actions that were performed. The mediator is not required to do this however useful information can be returned to the OpenHIM-core in this way. If a structured response is not returned to the OpenHIM-core then what ever is returned to the OpenHIM-core  is pass directly on to the client that make the request.
+
+The structured object should be returned in the HTTP response for each request that the OpenHIM-core forwards to the mediator. If the mediator chooses to return a strucutred response then the mediator MUST return this object with a content-type header with the value: 'application/json+openhim'. If the mediator wants to set a specific content-type to return to the client, they can set this in the response object as a header (see below).
+
+The JSON object returned to the OpenHIM should take the following form:
+
+```
+{
+    "status": "Successful", // (optional) an indicator of the status of the transaction, this can be one of the following: ['Processing', 'Failed', 'Completed', 'Successful', 'Completed with error(s)']
+    "response": { ... }, // a response object as defined by OpenHIM-core - https://github.com/jembi/openhim-core-js/blob/master/src/model/transactions.coffee#L13-L18
+    "orchestrations": { ... }, // (optional) an array of orchestration objects as defined by OpenHIM-core - https://github.com/jembi/openhim-core-js/blob/master/src/model/transactions.coffee#L26-L30
+    "properties": { // (optional) a map of properties that the HIM may want to report
+        "pro1": "val",
+        "pro2": "val"
+    }
+}
+```
+
+Return transaction metrics
+==========================
+
+In addition to returning transaction metadata, a mediator MAY return transaction metrics about the transaction that is processes. To do this then a mediator MAY add a metrics object to the structured response object. This metrics object should be populated with any metrics that the mediator wishes to report.
+
+The OpenHIM-core must be be setup to use a metrics service for this function to be used. The metrics object MUST be formatted as follows (see https://github.com/jembi/openhim-core-js/issues/104 for more details):
+
+```
+"metrics": {
+    "<metric_name>": "62", // for metrics that apply to the entire transaction
+    "<orchestration_name>.<metric_name>": "16", // for metrics that apply to a particular orchestration step, the orchestration_name should reference an orchestration in the orchestrations object
+    ...
+}
+```
