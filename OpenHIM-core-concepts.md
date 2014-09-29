@@ -5,7 +5,7 @@ The OpenHIM is a tool helps to simplify interoperability between services in a S
 
 The core performs common functions that are useful for a SOA environment. It provides an interface that point of service application (clients) are able to contact in order to reach the services provided in the SOA. You can think of this interface as a reverse proxy for your applications but with some special features. These features include:
 
- * Access control - defaults to mutual TLS (client and server certificates) but can also be set to basic auth
+* Access control - defaults to mutual TLS (client and server certificates) but can also be set to basic auth
 * Every request and response is stored for accountability
 * Metrics are calculated to give an indication of how the SOA is running
 * Support for HTTP request or plain sockets
