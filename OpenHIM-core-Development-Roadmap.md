@@ -19,6 +19,7 @@ Planned releases
 * Generate daily/weekly summary reports
 * Implement mediator plugin architecture
 * Secure the API
+* Restrict who can view request and response body
 * Bug fixes
 
 ### OpenHIM 1.1.x - ETA: TBD
@@ -26,7 +27,6 @@ Planned releases
 * Add visualizer API
 * Allow the use of a statsd metrics service
 * New user registration email
-* Restrict who can view request and response body
 * Should we support async routes?
 * Bug fixes
 
