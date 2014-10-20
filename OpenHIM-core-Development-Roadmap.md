@@ -14,7 +14,7 @@ Current Release
 Planned releases
 ----------------
 
-### OpenHIM 1.0.x - ETA: early October 2014
+### OpenHIM 1.0.x - ETA: late October 2014
 
 * Generate daily/weekly summary reports
 * Implement mediator plugin architecture
