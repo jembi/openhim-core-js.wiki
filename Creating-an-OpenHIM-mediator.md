@@ -3,10 +3,13 @@ OpenHIM mediators are separate services that run independently to the OpenHIM an
 * Message format adaptation - this is the transformation of messages received in a certain format into another format (eg. HL7 v2 to HL7 v3 or MHD to XDS.b).
 * Message orchestration - this is the execution of a business function that may need to call out to other service endpoint on oother system. (eg. Enriching a message with a client's unique identifier retrieved from a client registry).
 
-Mediators can be built using any platform that is desired (some good options are Apache Camel, Mule ESB, or any language or platform that is a good fit for your needs). The only restriction is that the mediator MUST communicate with the OpenHIM-core in a particular way. There are 3 different types of communication that a mediator can have with the OpenHIM-core. These are described in the sections below.
+Mediators can be built using any platform that is desired (some good options are Apache Camel, Mule ESB, or any language or platform that is a good fit for your needs). The only restriction is that the mediator MUST communicate with the OpenHIM-core in a particular way. There are 3 different types of communication that a mediator can have with the OpenHIM-core. These are described later.
+
+Mediator communication with core
+================================
 
 Mediator registration
-=====================
+---------------------
 
 A mediator MUST register itself with the OpenHIM core each time it starts up. The registration process informs the OpenHIM core of some useful details:
 
@@ -42,7 +45,7 @@ The OpenHIM-core SHALL respond with an appropriate 4xx status if the mediator re
 The OpenHIM-core SHALL respond with an appropriate 5xx status if the mediator registration could not be completed due to server error in the OpenHIM-core.
 
 Return transaction metadata
-===========================
+---------------------------
 
 A mediator SHOULD return a structured object that indicates the response that should be returned to the user as well as metadata about the actions that were performed. The mediator is not required to do this however useful information can be returned to the OpenHIM-core in this way. If a structured response is not returned to the OpenHIM-core then what ever is returned to the OpenHIM-core  is pass directly on to the client that make the request.
 
@@ -63,7 +66,7 @@ The JSON object returned to the OpenHIM should take the following form:
 ```
 
 Return transaction metrics
-==========================
+--------------------------
 
 In addition to returning transaction metadata, a mediator MAY return transaction metrics about the transaction that is processes. To do this then a mediator MAY add a metrics object to the structured response object. This metrics object should be populated with any metrics that the mediator wishes to report.
 
