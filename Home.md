@@ -5,3 +5,4 @@ Documentation
 
 * [OpenHIM core concepts](https://github.com/jembi/openhim-core-js/wiki/OpenHIM-core-concepts)
 * [Creating an OpenHIM mediator](https://github.com/jembi/openhim-core-js/wiki/Creating-an-OpenHIM-mediator)
+* [RESTful API reference](https://github.com/jembi/openhim-core-js/wiki/RESTful-API-reference)
