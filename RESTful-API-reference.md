@@ -89,4 +89,4 @@ Tasks resource
 
 TODO
 
-If you have any questions that are not covered in this guide, please submit an issue with the 'documentation' label and we will strive to add it to this page.
+If you have any questions that are not covered in this guide, please [submit an issue](https://github.com/jembi/openhim-core-js/issues/new) with the 'documentation' label and we will strive to add it to this page.
