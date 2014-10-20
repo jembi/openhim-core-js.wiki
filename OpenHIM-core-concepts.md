@@ -27,3 +27,4 @@ OpenHIM terminology
 * Channel - a channel holds configuration that matches certain request received on the OpenHIM interface (usually by a certain URL pattern). The channel contains information like what routes to send the request to (there can be multiple of these per channel) and who has access to send request to this channel
 * Route - a description of an endpoint to forward requests to.
 
+If you have any questions that are not covered in this guide, please [submit an issue](https://github.com/jembi/openhim-console/issues/new) with the 'documentation' label and we will strive to add it to this page.
