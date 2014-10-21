@@ -39,8 +39,10 @@ set whether the group has any the Roles below.
 The roles are pretty self explanatory and are listed below with some brief explanations.
 
 1. Can view channel transactions
-2. Can view channel transaction bodies
-3. Can re-run transactions.
+2. Can view channel transaction bodies - bodies may contain private patient data
+3. Can re-run transactions. - this needs to be done with good reason because it may cause downstream duplicates and data corruption.
 
 
 ### Walk through and examples
+
+
