@@ -5,19 +5,19 @@
 In order to use the OpenHIM you have to be a registered user with the relevant permissions:
 A default super/admin user is provided when you first run the OpenHIM
 
-### user types:
-Default admin user: 
+## User types:
+**Default admin user: **
 `username: root@openhim.org
 password: openhim-password`
 
 NB: It is recommended that you change these as soon as you have installed the him to avoid abuse.
 
-Other users:
+**Other users:**
 Using the default admin user, you may create other users. these too may belong to the admin group or may belong to other groups. 
 
 NB: Users that belong to the admin group are Super Users.
 
-Purpose:
+**Purpose:**
 
 Users accounts are created in order to give users of the system an certain capabilities depending on the groups to which they belong. Users can access these capabilities through the OpenHIM console
 
