@@ -25,7 +25,7 @@ Users accounts are created in order to give users of the system an certain capab
 ### Differentiate from API clients:
 
 Clients are a special kind of user that can route transactions through the OpenHIM via the API
-further details  are provided in <link> this section </link>
+further details  are provided in [this section](https://github.com/jembi/openhim-console/wiki/Getting-started-guide#clients) 
 
 ### User Groups:
 
