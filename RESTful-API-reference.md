@@ -57,7 +57,50 @@ An example of how this is implemented in the OpenHIM Console see: https://github
 Channels resource
 =================
 
-TODO
+`https://<server>:<api_port>/channels`
+
+Fetch all channels
+------------------
+
+`GET /channels`
+
+The response status code will be `200` if successful and the response body will contain an array of channel objects. See the [channel schema](https://github.com/jembi/openhim-core-js/blob/master/src/model/channels.coffee).
+
+Add a channel
+-------------
+
+`POST /channels`
+
+with a body representing the channel to be added. See the [channel schema](https://github.com/jembi/openhim-core-js/blob/master/src/model/channels.coffee).
+
+The response code will be `201` is successful.
+
+Fetch a specific channel
+------------------------
+
+`GET /channels/:channelId`
+
+where `:channelId` is the `_id` property of the channel to fetch.
+
+The response status code will be `200` if successful and the response body will contain a channel object. See the [channel schema](https://github.com/jembi/openhim-core-js/blob/master/src/model/channels.coffee).
+
+Update a channel
+----------------
+
+`PUT /channels/:channelId`
+
+where `:channelId` is the `_id` property of the channel to fetch.
+
+The response code will be `200` if successful.
+
+Delete a channel
+----------------
+
+`DELETE /channels/:channelId`
+
+where `:channelId` is the `_id` property of the channel to fetch.
+
+The response code will be `200` if successful.
 
 Clients resource
 ================
