@@ -6,7 +6,8 @@ In order to use the OpenHIM you have to be a registered user with the relevant p
 A default super/admin user is provided when you first run the OpenHIM
 
 ## User types:
-**Default admin user: **
+**Default admin user **
+
 `username: root@openhim.org
 password: openhim-password`
 
