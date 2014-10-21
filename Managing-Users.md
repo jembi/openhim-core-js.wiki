@@ -45,4 +45,22 @@ The roles are pretty self explanatory and are listed below with some brief expla
 
 ### Walk through and examples
 
+1. To add a user as an admin user, navigate to the admin section and add the click the button to add the user.
+
+required fields, are as follows
+
+1. Email: this needs to be a valid and unique email 
+2. First Name 
+3. Last Name
+4. Groups
+5. Password and Confirm Password
+
+Optional Fields are as follows:
+
+1. MSISDN - should u want to receive sms alerts
+2. Recieve daily reports, via email
+3. Receive weekly reports, via email
+4. Filter & List settings: here you may pre-define how you want to view your transactions
+
+
 
