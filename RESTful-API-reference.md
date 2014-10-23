@@ -57,6 +57,8 @@ An example of how this is implemented in the OpenHIM Console see: https://github
 Channels resource
 =================
 
+Channels represent configuration setting of how to route requests through the OpenHIM.
+
 `https://<server>:<api_port>/channels`
 
 Fetch all channels
@@ -71,7 +73,7 @@ Add a channel
 
 `POST /channels`
 
-with a body representing the channel to be added. See the [channel schema](https://github.com/jembi/openhim-core-js/blob/master/src/model/channels.coffee).
+with a json body representing the channel to be added. See the [channel schema](https://github.com/jembi/openhim-core-js/blob/master/src/model/channels.coffee).
 
 The response code will be `201` is successful.
 
@@ -89,7 +91,7 @@ Update a channel
 
 `PUT /channels/:channelId`
 
-where `:channelId` is the `_id` property of the channel to fetch.
+where `:channelId` is the `_id` property of the channel to update and with a json body representing the channel updates. See the [channel schema](https://github.com/jembi/openhim-core-js/blob/master/src/model/channels.coffee).
 
 The response code will be `200` if successful.
 
@@ -98,37 +100,310 @@ Delete a channel
 
 `DELETE /channels/:channelId`
 
-where `:channelId` is the `_id` property of the channel to fetch.
+where `:channelId` is the `_id` property of the channel to delete.
 
 The response code will be `200` if successful.
 
 Clients resource
 ================
 
-TODO
+Other system that send request for the OpenHIM to forward.
+
+`https://<server>:<api_port>/clients`
+
+Fetch all clients
+------------------
+
+`GET /clients`
+
+The response status code will be `200` if successful and the response body will contain an array of client objects. See the [clients schema](https://github.com/jembi/openhim-core-js/blob/master/src/model/clients.coffee).
+
+Add a client
+-------------
+
+`POST /clients`
+
+with a json body representing the client to be added. See the [clients schema](https://github.com/jembi/openhim-core-js/blob/master/src/model/clients.coffee).
+
+The response code will be `201` is successful.
+
+Fetch a specific client
+------------------------
+
+`GET /clients/:clientId`
+
+where `:clientId` is the `_id` property of the client to fetch.
+
+The response status code will be `200` if successful and the response body will contain a client object. See the [client schema](https://github.com/jembi/openhim-core-js/blob/master/src/model/clients.coffee).
+
+Fetch a specific client by domain
+---------------------------------
+
+`GET /clients/:clientDomain`
+
+where `:clientDomain` is the `domain` property of the client to fetch.
+
+The response status code will be `200` if successful and the response body will contain a client object. See the [client schema](https://github.com/jembi/openhim-core-js/blob/master/src/model/clients.coffee).
+
+Update a client
+---------------
+
+`PUT /clients/:clientId`
+
+where `:clientId` is the `_id` property of the client to update.
+
+The response code will be `200` if successful.
+
+Delete a client
+---------------
+
+`DELETE /clients/:clientId`
+
+where `:clientId` is the `_id` property of the client to delete.
+
+The response code will be `200` if successful.
 
 Users resource
 ==============
 
-TODO
+Users of the system.
+
+`https://<server>:<api_port>/users`
+
+Fetch all users
+---------------
+
+`GET /users`
+
+The response status code will be `200` if successful and the response body will contain an array of users objects. See the [user schema](https://github.com/jembi/openhim-core-js/blob/master/src/model/users.coffee).
+
+Add a user
+----------
+
+`POST /users`
+
+with a json body representing the user to be added. See the [users schema](https://github.com/jembi/openhim-core-js/blob/master/src/model/users.coffee).
+
+The response code will be `201` is successful.
+
+Fetch a specific user by email address
+--------------------------------------
+
+`GET /users/:email`
+
+where `:email` is the `email` property of the user to fetch.
+
+The response status code will be `200` if successful and the response body will contain a user object. See the [user schema](https://github.com/jembi/openhim-core-js/blob/master/src/model/users.coffee).
+
+Update a user
+----------------
+
+`PUT /users/:email`
+
+where `:email` is the `email` property of the user to update and with a json body representing the user updates. See the [user schema](https://github.com/jembi/openhim-core-js/blob/master/src/model/users.coffee).
+
+The response code will be `200` if successful.
+
+Delete a user
+----------------
+
+`DELETE /users/:email`
+
+where `:email` is the `email` property of the user to delete.
+
+The response code will be `200` if successful.
 
 Transactions resource
 =====================
 
-TODO
+Transactions store details about request and responses send through specifc channels.
 
-Contact group resource
-======================
+`https://<server>:<api_port>/transactions`
 
-TODO
+Fetch all transactions
+------------------
 
-Metrics resource
-================
+`GET /transactions`
 
-TODO
+The response status code will be `200` if successful and the response body will contain an array of transaction objects. See the [transaction schema](https://github.com/jembi/openhim-core-js/blob/master/src/model/transactions.coffee).
+
+Add a transaction
+-----------------
+
+`POST /transactions`
+
+with a json body representing the transaction to be added. See the [transactions schema](https://github.com/jembi/openhim-core-js/blob/master/src/model/transactions.coffee).
+
+The response code will be `201` is successful.
+
+Fetch a specific transaction
+----------------------------
+
+`GET /transactions/:transactionId`
+
+where `:transactionId` is the `_id` property of the user to fetch.
+
+The response status code will be `200` if successful and the response body will contain a transaction object. See the [transaction schema](https://github.com/jembi/openhim-core-js/blob/master/src/model/transactions.coffee).
+
+Find transactions by client Id
+------------------------------
+
+`GET /transactions/apps/:clientId`
+
+where `:clientId` is the `clientID` property of the client we wish to find transaction for.
+
+The response status code will be `200` if successful and the response body will contain an array of transaction objects. See the [transaction schema](https://github.com/jembi/openhim-core-js/blob/master/src/model/transactions.coffee).
+
+Update a transaction
+--------------------
+
+`PUT /transactions/:transactionId`
+
+where `:transactionId` is the `_id` property of the transaction to update and with a json body representing the transaction updates. See the [transaction schema](https://github.com/jembi/openhim-core-js/blob/master/src/model/transactions.coffee).
+
+The response code will be `200` if successful.
+
+Delete a transaction
+--------------------
+
+`DELETE /transactions/:transactionId`
+
+where `:transactionId` is the `_id` property of the transaction to delete.
+
+The response code will be `200` if successful.
+
+Contact groups resource
+=======================
+
+Contact group define logical groups of users used for contacting user en masse.
+
+`https://<server>:<api_port>/groups`
+
+Fetch all groups
+------------------
+
+`GET /groups`
+
+The response status code will be `200` if successful and the response body will contain an array of group objects. See the [contact groups schema](https://github.com/jembi/openhim-core-js/blob/master/src/model/contactGroups.coffee).
+
+Add a group
+-------------
+
+`POST /groups`
+
+with a json body representing the group to be added. See the [contact groups schema](https://github.com/jembi/openhim-core-js/blob/master/src/model/contactGroups.coffee).
+
+The response code will be `201` is successful.
+
+Fetch a specific group
+------------------------
+
+`GET /groups/:groupId`
+
+where `:groupId` is the `_id` property of the group to fetch.
+
+The response status code will be `200` if successful and the response body will contain a group object. See the [contact group schema](https://github.com/jembi/openhim-core-js/blob/master/src/model/contactGroups.coffee).
+
+Update a group
+---------------
+
+`PUT /groups/:groupId`
+
+where `:groupId` is the `_id` property of the group to update.
+
+The response code will be `200` if successful.
+
+Delete a group
+---------------
+
+`DELETE /groups/:groupId`
+
+where `:groupId` is the `_id` property of the group to delete.
+
+The response code will be `200` if successful.
 
 Tasks resource
 ==============
+
+Tasks are used to submit transaction to be re-run.
+
+`https://<server>:<api_port>/tasks`
+
+Fetch all tasks
+---------------
+
+`GET /tasks`
+
+The response status code will be `200` if successful and the response body will contain an array of task objects. See the [tasks schema](https://github.com/jembi/openhim-core-js/blob/master/src/model/tasks.coffee).
+
+Add a task
+-------------
+
+`POST /tasks`
+
+with a json body representing the task to be added. See the [tasks schema](https://github.com/jembi/openhim-core-js/blob/master/src/model/tasks.coffee).
+
+The response code will be `201` is successful.
+
+Fetch a specific task
+------------------------
+
+`GET /tasks/:taskId`
+
+where `:taskId` is the `_id` property of the task to fetch.
+
+The response status code will be `200` if successful and the response body will contain a task object. See the [task schema](https://github.com/jembi/openhim-core-js/blob/master/src/model/tasks.coffee).
+
+Update a task
+---------------
+
+`PUT /tasks/:taskId`
+
+where `:taskId` is the `_id` property of the task to update.
+
+The response code will be `200` if successful.
+
+Delete a task
+---------------
+
+`DELETE /tasks/:taskId`
+
+where `:taskId` is the `_id` property of the task to delete.
+
+The response code will be `200` if successful.
+
+Mediators
+=========
+
+`https://<server>:<api_port>/mediators`
+
+Fetch all mediators
+---------------
+
+`GET /mediators`
+
+The response status code will be `200` if successful and the response body will contain an array of mediator objects. See the [mediators schema](https://github.com/jembi/openhim-core-js/blob/master/src/model/mediators.coffee).
+
+Add a mediator
+-------------
+
+`POST /mediators`
+
+with a json body representing the mediator to be added. See the [mediators schema](https://github.com/jembi/openhim-core-js/blob/master/src/model/mediators.coffee).
+
+The response code will be `201` is successful.
+
+Fetch a specific mediator
+------------------------
+
+`GET /mediators/:uuid`
+
+where `:uuid` is the `uuid` property of the mediator to fetch.
+
+The response status code will be `200` if successful and the response body will contain a mediator object. See the [mediator schema](https://github.com/jembi/openhim-core-js/blob/master/src/model/mediators.coffee).
+
+Metrics resource
+================
 
 TODO
 
