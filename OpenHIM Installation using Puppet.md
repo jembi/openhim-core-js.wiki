@@ -3,7 +3,7 @@ OpenHIM Installation Using Puppet Scripts
 
 To setup the OpenHIM can seem like quite a dawning task, but this has been made a lot easier using a Puppet script. A Puppet script allows you to setup the entire OpenHIM core or OpenHIM console all from one file. If you follow the steps found below you should have your openHIM instance setup in under and hour. 
 
-### Prerequisites
+### Pre-requisites
 * You have root access to the server you will be deploying to.
 * You have a fresh/clean instance of the server
 * You have some basic knowledge of working on a UNIX server.
