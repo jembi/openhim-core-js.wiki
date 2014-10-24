@@ -1,5 +1,5 @@
-OpenHIM Installation Using Puppet Script
-========================================
+OpenHIM Installation Using Puppet Scripts
+=========================================
 
 To setup the OpenHIM can seem like quite a dawning task, but this has been made a lot easier using a Puppet script. A Puppet script allows you to setup the entire OpenHIM core or OpenHIM console all from one file. If you follow the steps found below you should have your openHIM instance setup in under and hour. 
 
@@ -28,4 +28,4 @@ To setup the OpenHIM can seem like quite a dawning task, but this has been made 
     * sudo puppet apply openhim-core-js/infrastructure/deployment/env/openhim-core-js.pp
     * sudo puppet apply openhim-console/infrastructure/deployment/env/openhim-core-js.pp
 
-If all steps were followed accordingly and no errors occurred, your openHIM instance should be up and running. In the root, two shell scripts will be created (deploy-openhim-core.sh and deploy-openhim-console.sh) which you can call to re-deploy the instances and to pull the latest code from the githib repository.
+If all steps were followed accordingly and no errors occurred, your OpenHIM instance should be up and running. In the root, two shell scripts will be created (deploy-openhim-core.sh and deploy-openhim-console.sh) which you can call to re-deploy the instances and to pull the latest code from the Github repository.
