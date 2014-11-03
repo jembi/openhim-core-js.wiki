@@ -54,7 +54,7 @@ with a body contain the following sample structure:
 
 ```
 {
-    uuid: "<a UUID>", // A unique identifier to identify the mediator, this identifier should always stay the same even if the mediator changes
+    urn: "<a unique URN>", // A unique identifier to identify the mediator, this identifier should always stay the same even if the mediator changes (eg. "urn:openhim-mediator:my-awesome-mediator")
     version: "", // the version of the mediator, if this is incremented the OpenHIM-core will update the channel configuration - expects a semver string
     name: "", // a human readable name for the mediator
     defaultChannelConfig: [ // (optional) an array of default channels to add for this mediator
