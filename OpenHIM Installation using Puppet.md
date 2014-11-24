@@ -26,7 +26,7 @@ To setup the OpenHIM can seem like quite a dawning task, but this has been made 
     * git clone https://github.com/jembi/openhim-console.git
 * Execute Puppet scripts
     * sudo puppet apply openhim-core-js/infrastructure/deployment/env/openhim-core-js.pp
-    * sudo puppet apply openhim-console/infrastructure/deployment/env/openhim-core-js.pp
+    * sudo puppet apply openhim-console/infrastructure/deployment/env/openhim-console.pp
 
 If all steps were followed accordingly and no errors occurred, your OpenHIM instance should be up and running. In the root, two shell scripts will be created (**deploy-openhim-core.sh** and **deploy-openhim-console.sh**) which you can call to re-deploy the instances and to pull the latest code from the Github repository.
 
