@@ -23,11 +23,22 @@ Planned releases
 * Bug fixes
 
 ### OpenHIM 1.1.x - ETA: TBD
+* OpenHIM.org
+* Remove legacy OpenHIM links
+* Add visualizer API [DONE]
+* ATNA audit logging and UI for viewing auditing (5)
+* Documentation- tutorial?? FAQ (5)
+* Allow the use of a statsd metrics service (4) (find limits??)
 
-* Add visualizer API
-* Allow the use of a statsd metrics service
-* New user registration email
-* Should we support async routes?
+* New user registration email (2)
+* Should we support async routes? (1)
+* ??Custom pages.... - static content (1)
+* Load balancing / redundancy
+* Exporting of channel config
+* Releasing npm package
+
+
+
 * Bug fixes
 
 Prior releases
