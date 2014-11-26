@@ -1,7 +1,45 @@
 Current Release
 ---------------
 
-### OpenHIM 0.2.x - 25 Sep 2014
+### OpenHIM 1.0.x - Released: 11 November 2014
+
+* A new mediator plugin architecture
+* Daily or weekly summary reports
+* Enhanced security of the OpenHIM API
+* Ability to restrict who can view request and response body
+* Transaction correlation ID added to forwarded transactions
+* Many Bug fixes
+
+For more details on the issues completed in this release see: https://github.com/jembi/openhim-core-js/issues?q=milestone%3Av1.0.x+is%3Aclosed
+
+Planned releases
+----------------
+
+### OpenHIM 1.1.x - ETA: TBD
+
+* Updated landing to page for the tool (OpenHIM.org)
+* Remove legacy OpenHIM links, redirect people to this new tool
+* Add visualizer API
+* Restricted/not-stored request and response bodies
+* Add default ATNA audit logging (5 votes)
+* Improve documentation: tutorial and FAQ (5 votes)
+* Allow the use of a statsd metrics service (4 votes)
+* Bug fixes
+
+### OpenHIM future releases
+
+* New user registration email (2 votes)
+* Should we support async routes? (1 vote)
+* Allow user to add custom pages with static content, perhaps to explain what their instance does (1 vote)
+* Allow routes to be load balanced
+* Allow exporting of channel config
+* Release as a npm package for easier installation
+* Bug fixes
+
+Prior releases
+--------------
+
+### OpenHIM 0.2.x - Released: 25 September 2014
 
 * Add channel metrics API
 * Add dashboard metrics API
@@ -11,44 +49,11 @@ Current Release
 * Bug fixes
 * Bug fixes for Liberia
 
-Planned releases
-----------------
-
-### OpenHIM 1.0.x - ETA: late October 2014
-
-* Generate daily/weekly summary reports
-* Implement mediator plugin architecture
-* Secure the API
-* Restrict who can view request and response body
-* Bug fixes
-
-### OpenHIM 1.1.x - ETA: TBD
-* OpenHIM.org
-* Remove legacy OpenHIM links
-* Add visualizer API [DONE]
-* ATNA audit logging and UI for viewing auditing (5)
-* Documentation- tutorial?? FAQ (5)
-* Allow the use of a statsd metrics service (4) (find limits??)
-
-* New user registration email (2)
-* Should we support async routes? (1)
-* ??Custom pages.... - static content (1)
-* Load balancing / redundancy
-* Exporting of channel config
-* Releasing npm package
-
-
-
-* Bug fixes
-
-Prior releases
---------------
-
-### OpenHIM 0.1 - released: 11 Aug 2014
+### OpenHIM 0.1 - Released: 11 Aug 2014
 
 * Routing of HTTP requests
 * TLS and basic auth authentication of requests
 * Authorisation of client access to particular channels
 * A management API for managing clients, users and channels
 * The ability to queue transactions to be re-run
-* Storage of request and response metadata for each transaction recieved
+* Storage of request and response metadata for each transaction received
