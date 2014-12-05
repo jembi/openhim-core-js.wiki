@@ -3,7 +3,8 @@ See what planned for the OpenHIM-core in the [roadmap](https://github.com/jembi/
 Documentation
 =======================
 
-* [OpenHIM core concepts](https://github.com/jembi/openhim-core-js/wiki/OpenHIM-core-concepts)
-* [Creating an OpenHIM mediator](https://github.com/jembi/openhim-core-js/wiki/Creating-an-OpenHIM-mediator)
-* [OpenHIM Installation Using Puppet](https://github.com/jembi/openhim-core-js/wiki/OpenHIM-Installation-using-Puppet)
+* [OpenHIM Core concepts](https://github.com/jembi/openhim-core-js/wiki/OpenHIM-core-concepts)
+* [Creating a mediator](https://github.com/jembi/openhim-core-js/wiki/Creating-an-OpenHIM-mediator)
+* [Installation Using Puppet](https://github.com/jembi/openhim-core-js/wiki/OpenHIM-Installation-using-Puppet)
+* [Running core as a developer](https://github.com/jembi/openhim-core-js/wiki/Running-the-OpenHIM-as-a-developer)
 * [RESTful API reference](https://github.com/jembi/openhim-core-js/wiki/RESTful-API-reference)
