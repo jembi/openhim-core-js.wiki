@@ -1,16 +1,15 @@
 OpenHIM Installation Using Puppet Scripts
 =========================================
 
-To setup the OpenHIM can seem like quite a dawning task, but this has been made a lot easier using a Puppet script. A Puppet script allows you to setup the entire OpenHIM core or OpenHIM console all from one file. If you follow the steps found below you should have your openHIM instance setup in under and hour. 
+Setting up the OpenHIM can seem like quite a daunting task, but this can be made a lot easier by using our Puppet scripts. A Puppet script allows you to setup the entire OpenHIM core or OpenHIM console all from one file. If you follow the steps found below you should have your OpenHIM instance up and running after only a couple of minutes! 
 
 ### Pre-requisites
-* You have root access to the server you will be deploying to.
+* You have root or sudo access to the server you will be deploying to.
 * You have a fresh/clean instance of the server
 * You have some basic knowledge of working on a UNIX server.
 
 ### Steps
-* Log in to your server with your root credentials.
-* Ensure you are in your root directory.
+* Log in to your server and ensure you are in your home directory.
 * Install Puppet - [Ubuntu/Debian Install Guide] (https://docs.puppetlabs.com/guides/install_puppet/install_debian_ubuntu.html)
     * wget http://apt.puppetlabs.com/puppetlabs-release-trusty.deb
     * sudo dpkg -i puppetlabs-release-trusty.deb 
