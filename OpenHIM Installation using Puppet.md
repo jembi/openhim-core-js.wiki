@@ -11,21 +11,21 @@ Setting up the OpenHIM can seem like quite a daunting task, but this can be made
 ### Steps
 * Log in to your server and ensure you are in your home directory.
 * Install Puppet - [Ubuntu/Debian Install Guide] (https://docs.puppetlabs.com/guides/install_puppet/install_debian_ubuntu.html)
-    * wget http://apt.puppetlabs.com/puppetlabs-release-trusty.deb
-    * sudo dpkg -i puppetlabs-release-trusty.deb 
-    * sudo apt-get update
-    * sudo apt-get install puppet
-    * puppet --version (**To ensure you have puppet installed**)
+    * `wget http://apt.puppetlabs.com/puppetlabs-release-trusty.deb`
+    * `sudo dpkg -i puppetlabs-release-trusty.deb`
+    * `sudo apt-get update`
+    * `sudo apt-get install puppet`
+    * `puppet --version` (**To ensure you have puppet installed**)
 * Install required Puppet modules
-    * sudo puppet module install willdurand/nodejs
-    * sudo puppet module install puppetlabs/mongodb
+    * `sudo puppet module install willdurand/nodejs`
+    * `sudo puppet module install puppetlabs/mongodb`
 * Install Github and clone repositories (in the root)
-    * sudo apt-get install git
-    * git clone https://github.com/jembi/openhim-core-js.git
-    * git clone https://github.com/jembi/openhim-console.git
+    * `sudo apt-get install git`
+    * `git clone https://github.com/jembi/openhim-core-js.git`
+    * `git clone https://github.com/jembi/openhim-console.git`
 * Execute Puppet scripts
-    * sudo puppet apply openhim-core-js/infrastructure/deployment/env/openhim-core-js.pp
-    * sudo puppet apply openhim-console/infrastructure/deployment/env/openhim-console.pp
+    * `sudo puppet apply openhim-core-js/infrastructure/deployment/env/openhim-core-js.pp`
+    * `sudo puppet apply openhim-console/infrastructure/deployment/env/openhim-console.pp`
 
 If all steps were followed accordingly and no errors occurred, your OpenHIM instance should be up and running. In the root, two shell scripts will be created (**deploy-openhim-core.sh** and **deploy-openhim-console.sh**) which you can call to re-deploy the instances and to pull the latest code from the Github repository.
 
