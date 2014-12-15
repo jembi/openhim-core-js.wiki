@@ -48,7 +48,7 @@ A mediator MUST register itself with the OpenHIM core each time it starts up. Th
 
 In order to register itself a mediator MUST send an API request to the OpenHIM-core with the following format:
 
-`POST http://<openhim-core_host>:<api_port>/mediators`
+`POST https://<openhim-core_host>:<api_port>/mediators`
 
 with a body contain the following sample structure:
 
@@ -58,11 +58,11 @@ with a body contain the following sample structure:
     version: "", // the version of the mediator, if this is incremented the OpenHIM-core will update the channel configuration - expects a semver string
     name: "", // a human readable name for the mediator
     defaultChannelConfig: [ // (optional) an array of default channels to add for this mediator
-        { ... }, // a channel object as defined by the OpenHIM-core - see https://github.com/jembi/openhim-core-js/blob/master/src/model/channels.coffee#L23-L53
+        { ... }, // a channel object as defined by the OpenHIM-core - see https://github.com/jembi/openhim-core-js/blob/8264a9b7c81a05853c20cd071e379d23d740dd33/src/model/channels.coffee#L23-L56
         { ... }
     ],
     endpoints: [ // (A minimum of 1 endpoint must be defined) an array of endpoints that the mediator can be contacted on
-        { ... }, // a route object as defined by OpenHIM-core - see https://github.com/jembi/openhim-core-js/blob/master/src/model/channels.coffee#L5-L15
+        { ... }, // a route object as defined by OpenHIM-core - see https://github.com/jembi/openhim-core-js/blob/8264a9b7c81a05853c20cd071e379d23d740dd33/src/model/channels.coffee#L5-L15
         { ... }
     ]
 }
@@ -85,8 +85,8 @@ The JSON object returned to the OpenHIM should take the following form:
 {
     x-mediator-urn: "<a unique URN>", //same as the mediator's urn 
     "status": "Successful", // (optional) an indicator of the status of the transaction, this can be one of the following: ['Processing', 'Failed', 'Completed', 'Successful', 'Completed with error(s)']
-    "response": { ... }, // a response object as defined by OpenHIM-core - see https://github.com/jembi/openhim-core-js/blob/master/src/model/transactions.coffee#L13-L18
-    "orchestrations": { ... }, // (optional) an array of orchestration objects as defined by OpenHIM-core - see https://github.com/jembi/openhim-core-js/blob/master/src/model/transactions.coffee#L26-L30
+    "response": { ... }, // a response object as defined by OpenHIM-core - see https://github.com/jembi/openhim-core-js/blob/8264a9b7c81a05853c20cd071e379d23d740dd33/src/model/transactions.coffee#L13-L18
+    "orchestrations": { ... }, // (optional) an array of orchestration objects as defined by OpenHIM-core - see https://github.com/jembi/openhim-core-js/blob/8264a9b7c81a05853c20cd071e379d23d740dd33/src/model/transactions.coffee#L28-L32
     "properties": { // (optional) a map of properties that the mediator may want to report
         "pro1": "val",
         "pro2": "val"
