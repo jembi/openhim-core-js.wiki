@@ -83,7 +83,7 @@ The JSON object returned to the OpenHIM should take the following form:
 
 ```
 {
-    x-mediator-urn: "<a unique URN>", //same as the mediator's urn 
+    "x-mediator-urn": "<a unique URN>", //same as the mediator's urn 
     "status": "Successful", // (optional) an indicator of the status of the transaction, this can be one of the following: ['Processing', 'Failed', 'Completed', 'Successful', 'Completed with error(s)']
     "response": { ... }, // a response object as defined by OpenHIM-core - see https://github.com/jembi/openhim-core-js/blob/8264a9b7c81a05853c20cd071e379d23d740dd33/src/model/transactions.coffee#L13-L18
     "orchestrations": { ... }, // (optional) an array of orchestration objects as defined by OpenHIM-core - see https://github.com/jembi/openhim-core-js/blob/8264a9b7c81a05853c20cd071e379d23d740dd33/src/model/transactions.coffee#L28-L32
