@@ -11,3 +11,5 @@ Steps
  * `vagrant up`
 
 And that's it! Your Vagrant instance should now be up and running. You can access it by running the command `vagrant ssh`. The OpenHIM itself will be available in the `/openhim-core-js` directory.
+
+When you're done you can dispose of the instance by running `vagrant destroy`.
