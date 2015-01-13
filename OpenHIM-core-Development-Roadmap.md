@@ -35,6 +35,7 @@ Planned releases
 * Allow routes to be load balanced
 * Allow importing/exporting of channel config
 * Release as a npm package for easier installation
+* Implement a 'keystore' were a user to can add certificates to authorise clients
 * Bug fixes
 
 Prior releases
