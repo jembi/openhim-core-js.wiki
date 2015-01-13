@@ -22,6 +22,7 @@ Planned releases
 * Add visualizer API
 * Restricted/not-stored request and response bodies
 * Add default ATNA audit logging (5 votes)
+* Incorporate an ATNA audit repository
 * Improve documentation: tutorial and FAQ (5 votes)
 * Allow the use of a statsd metrics service (4 votes)
 * Bug fixes
@@ -32,7 +33,7 @@ Planned releases
 * Should we support async routes? (1 vote)
 * Allow user to add custom pages with static content, perhaps to explain what their instance does (1 vote)
 * Allow routes to be load balanced
-* Allow exporting of channel config
+* Allow importing/exporting of channel config
 * Release as a npm package for easier installation
 * Bug fixes
 
