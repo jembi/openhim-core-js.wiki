@@ -23,19 +23,6 @@ If you would like to run the console as well, the easiest way is to fire up anot
 git clone https://github.com/jembi/openhim-console.git
 cd openhim-console/infrastructure/deployment/env
 vagrant up
-```
-
-Note that you'll have to point console to the core instance. To do so, determine the IP address for the core vagrant instance:
-```
-cd openhim-console/infrastructure/deployment/env
-vagrant ssh
-> ifconfig
-```
-and edit **openhim-console/app/config/default.json**, updating it with the correct address.
-
-Now you can launch console:
-```
-cd openhim-console/infrastructure/deployment/env
 vagrant ssh
 > cd /openhim-console
 > grunt serve
