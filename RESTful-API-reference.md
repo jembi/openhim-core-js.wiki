@@ -405,6 +405,22 @@ The response status code will be `200` if successful and the response body will 
 Metrics resource
 ================
 
-TODO
+Global Metrics
+--------------
+
+`https://<server>:<api_port>/metrics`
+
+`/metrics`
+
+This fetches global load and transaction duration metrics for all channels that the logged in user has permissions to view. 
+
+These are fetched from either aggregating transaction data from MongoDB or from an instance of the statd metrics service. This depends on the configuration of the HIM in question.
+
+`/metrics/status`
+
+This breaks down the global load metrics by channel and buy status, where the status, could either be 'Processing', 'Failed', 'Completed', 'Successful', 'Completed with error(s)'
+
+Channel Metrics
+---------------
 
 If you have any questions that are not covered in this guide, please [submit an issue](https://github.com/jembi/openhim-core-js/issues/new) with the 'documentation' label and we will strive to add it to this page.
