@@ -424,3 +424,36 @@ Channel Metrics
 ---------------
 
 If you have any questions that are not covered in this guide, please [submit an issue](https://github.com/jembi/openhim-core-js/issues/new) with the 'documentation' label and we will strive to add it to this page.
+
+Keystore resource
+=================
+
+The keystore resource allows you to set and fetch the server certificate and key and set and query trusted certificates.
+
+
+`GET keystore/cert` - 
+returns 200 ok with `{ subject: '', issuer: '', validity: '', cert: '<pem string>' }`
+
+`GET keystore/ca` - gets the array of trusted ca certs
+returns 200 ok with `[ { subject: '', issuer: '', validity: '', cert: '<pem string>' }, ... ]`
+
+`GET keystore/ca/_id` - gets a ca cert by its _id
+returns 200 ok with `{ subject: '', issuer: '', validity: '', cert: '<pem string>' }`
+
+`POST keystore/key` - sets the HIM server key
+data `{ key: '<pem string>' }`
+returns 201 ok
+
+`POST keystore/cert` - sets the HIM server cert
+data `{ cert: '<pem string>' }`
+returns 201 ok
+
+`POST keystore/ca/cert` - adds a cert to the list of ca certs
+data `{ cert: '<pem string>' }`
+returns 201 ok
+
+`DELETE keystore/ca/_id` - removes a ca cert by its _id
+returns 200 ok
+
+`GET keystore/validity`- queries the validity of the server cert and private key
+return 200 ok with `{ valid: true|false}`
