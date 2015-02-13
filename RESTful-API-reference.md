@@ -430,30 +430,53 @@ Keystore resource
 
 The keystore resource allows you to set and fetch the server certificate and key and set and query trusted certificates.
 
+Get the current HIM server cert
+-------------------------------
 
-`GET keystore/cert` - 
+`GET keystore/cert`
 returns 200 ok with `{ subject: '', issuer: '', validity: '', cert: '<pem string>' }`
 
-`GET keystore/ca` - gets the array of trusted ca certs
+Gets the array of trusted ca certs
+----------------------------------
+
+`GET keystore/ca`
 returns 200 ok with `[ { subject: '', issuer: '', validity: '', cert: '<pem string>' }, ... ]`
 
-`GET keystore/ca/_id` - gets a ca cert by its _id
+gets a ca cert by its _id
+-------------------------
+
+`GET keystore/ca/_id`
 returns 200 ok with `{ subject: '', issuer: '', validity: '', cert: '<pem string>' }`
 
-`POST keystore/key` - sets the HIM server key
+Sets the HIM server key
+-----------------------
+
+`POST keystore/key`
 data `{ key: '<pem string>' }`
 returns 201 ok
 
-`POST keystore/cert` - sets the HIM server cert
+Sets the HIM server cert
+------------------------
+
+`POST keystore/cert`
 data `{ cert: '<pem string>' }`
 returns 201 ok
 
-`POST keystore/ca/cert` - adds a cert to the list of ca certs
+Adds a cert to the list of ca certs
+-----------------------------------
+
+`POST keystore/ca/cert`
 data `{ cert: '<pem string>' }`
 returns 201 ok
 
-`DELETE keystore/ca/_id` - removes a ca cert by its _id
+Removes a ca cert by its _id
+----------------------------
+
+`DELETE keystore/ca/_id`
 returns 200 ok
 
-`GET keystore/validity`- queries the validity of the server cert and private key
+Queries the validity of the server cert and private key
+-------------------------------------------------------
+
+`GET keystore/validity`
 return 200 ok with `{ valid: true|false}`
