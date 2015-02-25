@@ -15,27 +15,28 @@ For more details on the issues completed in this release see: https://github.com
 Planned releases
 ----------------
 
-### OpenHIM 1.1.x - ETA: TBD
+### OpenHIM 1.1.x - ETA: end of February 2015
 
 * Updated landing to page for the tool (OpenHIM.org)
-* Remove legacy OpenHIM links, redirect people to this new tool
 * Add visualizer API
 * Restricted/not-stored request and response bodies
-* Add default ATNA audit logging (5 votes)
-* Incorporate an ATNA audit repository
-* Improve documentation: tutorial and FAQ (5 votes)
-* Allow the use of a statsd metrics service (4 votes)
-* Bug fixes
-
-### OpenHIM future releases
-
-* New user registration email (2 votes)
-* Should we support async routes? (1 vote)
-* Allow user to add custom pages with static content, perhaps to explain what their instance does (1 vote)
-* Allow routes to be load balanced
+* Improved documentation: tutorial and FAQ (see openhim.org)
+* Allow the use of a statsd metrics service
+* Send new user a registration email
 * Allow importing/exporting of channel config
 * Release as a npm package for easier installation
-* Implement a 'keystore' were a user to can add certificates to authorise clients
+* Implement a 'keystore' were a user to can add and manage certificates
+* TLS support for MLLP routes
+* Enable the server to be restarted via the API
+* Support for public channels and better choice of channel authorisation
+* Bug fixes and code refactoring
+
+### OpenHIM future releases
+* Should we support async routes?
+* Allow user to add custom pages with static content, perhaps to explain what their instance does (1 vote)
+* Allow routes to be load balanced
+* Add default ATNA audit logging
+* Incorporate an ATNA audit repository
 * Bug fixes
 
 Prior releases
