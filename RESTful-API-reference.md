@@ -423,6 +423,72 @@ This breaks down the global load metrics by channel and buy status, where the st
 Channel Metrics
 ---------------
 
+`/metrics/[type]/[channelId]
+
+When [type] is status you may expect a response like this
+
+```json
+[  
+   {  
+      "_id":{  
+         "channelID":"542530aef4e8c76f482bced9"
+      },
+      "failed":409,
+      "successful":280,
+      "processing":0,
+      "completed":0,
+      "completedWErrors":0
+   }
+]
+```
+
+When [type] is hour, day, or month you may expect a response like this
+
+```json
+[  
+   {  
+      "load":1118,
+      "avgResp":48223.69219653179,
+      "timestamp":"2015-02-19T00:00:00.000Z"
+   },
+   {  
+      "load":1725,
+      "avgResp":31724.939194741168,
+      "timestamp":"2015-02-20T00:00:00.000Z"
+   },
+   {  
+      "load":1710,
+      "avgResp":34803.78491859469,
+      "timestamp":"2015-02-21T00:00:00.000Z"
+   },
+   {  
+      "load":1580,
+      "avgResp":19637.350119904077,
+      "timestamp":"2015-02-22T00:00:00.000Z"
+   },
+   {  
+      "load":1637,
+      "avgResp":24750.785830618894,
+      "timestamp":"2015-02-23T00:00:00.000Z"
+   },
+   {  
+      "load":1704,
+      "avgResp":31745.67877786953,
+      "timestamp":"2015-02-24T00:00:00.000Z"
+   },
+   {  
+      "load":1828,
+      "avgResp":41017.4289276808,
+      "timestamp":"2015-02-25T00:00:00.000Z"
+   },
+   {  
+      "load":689,
+      "avgResp":37255.648590021694,
+      "timestamp":"2015-02-26T00:00:00.000Z"
+   }
+]
+```
+
 If you have any questions that are not covered in this guide, please [submit an issue](https://github.com/jembi/openhim-core-js/issues/new) with the 'documentation' label and we will strive to add it to this page.
 
 Keystore resource
