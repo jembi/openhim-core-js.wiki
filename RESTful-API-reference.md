@@ -325,7 +325,7 @@ The response code will be `200` if successful.
 Tasks resource
 ==============
 
-Tasks are used to submit transaction to be re-run.
+Tasks are used to submit transactions to be re-run.
 
 `https://<server>:<api_port>/tasks`
 
@@ -341,9 +341,19 @@ Add a task
 
 `POST /tasks`
 
-with a json body representing the task to be added. See the [tasks schema](https://github.com/jembi/openhim-core-js/blob/master/src/model/tasks.coffee).
+with a json body representing the task to be added in the following format:
+```
+{
+  "tids": [
+    "id#1",
+    "id#2",
+    ...
+    "id#N"
+  ]
+}
+```
 
-The response code will be `201` is successful.
+The response code will be `201` if successful.
 
 Fetch a specific task
 ------------------------
