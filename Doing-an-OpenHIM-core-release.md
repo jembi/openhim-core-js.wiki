@@ -1,4 +1,4 @@
-This page describes how the steps to follow to do an OpenHIM release.
+This page describes the steps to follow to do an OpenHIM release.
 
 1. `npm shrinkwrap`
 2. `git add npm-shrinkwrap.json`
