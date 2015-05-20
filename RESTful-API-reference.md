@@ -1,7 +1,7 @@
 Authenticating with the OpenHIM API
 ===================================
 
-Each and every API call that is made to the OpenHIM has to be authenticated. The authentication mechanism that is used can be fairly complex to work with however it provides decent security even un-encrypted.
+Each and every API call that is made to the OpenHIM has to be authenticated. The authentication mechanism that is used can be fairly complex to work with however it provides decent security.
 
 The authentication mechanism is based on http://stackoverflow.com/a/9387289/588776.
 
