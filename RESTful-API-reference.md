@@ -139,7 +139,7 @@ The response status code will be `200` if successful and the response body will 
 Fetch a specific client by domain
 ---------------------------------
 
-`GET /clients/:clientDomain`
+`GET /clients/domain/:clientDomain`
 
 where `:clientDomain` is the `domain` property of the client to fetch.
 
@@ -248,7 +248,7 @@ The response status code will be `200` if successful and the response body will 
 Find transactions by client Id
 ------------------------------
 
-`GET /transactions/apps/:clientId`
+`GET /transactions/clients/:clientId`
 
 where `:clientId` is the `clientID` property of the client we wish to find transaction for.
 
@@ -275,7 +275,7 @@ The response code will be `200` if successful.
 Contact groups resource
 =======================
 
-Contact group define logical groups of users used for contacting user en masse.
+A contact group (or contact list) defines logical groups of users used for contacting users en masse.
 
 `https://<server>:<api_port>/groups`
 
