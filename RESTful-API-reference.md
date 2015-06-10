@@ -220,6 +220,14 @@ Transactions store details about request and responses send through specifc chan
 
 `https://<server>:<api_port>/transactions`
 
+An important concept to grasp with a transaction is the meaning of a transactions status. Here is a description of what each state means:
+
+* Processing - We are waiting for responses from one or more routes
+* Successful - The primary route and all other routes returned successful http response codes (2xx).
+* Failed - The primary route has returned a failed http response code (5xx)
+* Completed - The primary route and the other routes did not return a failure http response code (5xx) but some weren't successful (2xx).
+* Completed with error(s) - The primary route did not return a failure http response code (5xx) but one of the routes did.
+
 Fetch all transactions
 ------------------
 
