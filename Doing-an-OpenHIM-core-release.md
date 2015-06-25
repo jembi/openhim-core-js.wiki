@@ -36,5 +36,5 @@ When all fixes have been applied, test thoroughly and create a new release as pe
 9. `git push origin vx.y.z` - push the new tag
 10. Create a [new github release](https://github.com/jembi/openhim-core-js/releases/new)
 
-When a particular version is no longer support, its support branch should be deleted.
+When a particular version is no longer supported, its support branch should be deleted.
 
