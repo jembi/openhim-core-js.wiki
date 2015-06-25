@@ -21,7 +21,7 @@ If the branch doesn't exist, create it from the latest tag for a particular rele
 else if the branch exists, simply check it out and continue from there
 * `git checkout support-vx.y`
 
-Ideally fixes should first be developed separately on merged into master. They can then be cherrypicked for the support release:
+Ideally fixes should first be developed separately and merged into master. They can then be cherrypicked for the support release:
 * `git cherry-pick bd68fe1c8cf81cbef2169414ce8440a7a2c69717`
 
 Although this may not always be possible, in which case the fixes can be added manually.
@@ -35,7 +35,6 @@ When all fixes have been applied, test thoroughly and create a new release as pe
 8. `git push origin support-vx.y`
 9. `git push origin vx.y.z` - push the new tag
 10. Create a [new github release](https://github.com/jembi/openhim-core-js/releases/new)
-11. Write a blog post on [openhim.org](http://www.openhim.org/) that includes the release notes.
 
 When a particular version is no longer support, its support branch should be deleted.
 
