@@ -1,4 +1,4 @@
-The OpenHIM is a tool helps to simplify interoperability between services in a SOA. The OpenHIM is split into two logical parts:
+The OpenHIM is a tool that helps to simplify interoperability between services in a SOA. The OpenHIM is split into two logical parts:
 
 1. The core
 2. The mediators
