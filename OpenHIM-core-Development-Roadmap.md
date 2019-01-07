@@ -31,21 +31,22 @@
 
 ## Reference materials
 <l>
-http://openhim.org/
-https://wiki.ohie.org/
-http://openhim.readthedocs.io
-https://github.com/jembi/openhim
-https://wiki.ohie.org/display/SUB/Interoperability+Layer+Community+Documentation
+<ul>(http://openhim.org/)</ul>
+<ul>(https://wiki.ohie.org/)</ul>
+<ul>(http://openhim.readthedocs.io)</ul>
+<ul>(https://github.com/jembi/openhim)</ul>
+<ul>(https://wiki.ohie.org/display/SUB/Interoperability+Layer+Community+Documentation)</ul>
 </l>
+
 ---
 
 ## OpenHIM Jembi implementation team
 
 <l>
-Thabo
-Brand
-Brett
-Brent
-Martin
-Matt
+<ul>Thabo</ul>
+<ul>Brand</ul>
+<ul>Brett</ul>
+<ul>Brent</ul>
+<ul>Martin</ul>
+<ul>Matt</ul>
 </l>
