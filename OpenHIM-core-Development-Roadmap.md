@@ -31,11 +31,11 @@
 
 ## Reference materials
 <l>
-<ul>(http://openhim.org/)</ul>
-<ul>(https://wiki.ohie.org/)</ul>
-<ul>(http://openhim.readthedocs.io)</ul>
-<ul>(https://github.com/jembi/openhim)</ul>
-<ul>(https://wiki.ohie.org/display/SUB/Interoperability+Layer+Community+Documentation)</ul>
+<ul> <http://openhim.org/> </ul>
+<ul> <https://wiki.ohie.org/> </ul>
+<ul> <http://openhim.readthedocs.io> </ul>
+<ul> <https://github.com/jembi/openhim> </ul>
+<ul> <https://wiki.ohie.org/display/SUB/Interoperability+Layer+Community+Documentation> </ul>
 </l>
 
 ---
