@@ -41,9 +41,9 @@
 ## OpenHIM Jembi implementation team
 
 
-* Brand
-* Brett
+* Brad
 * Brent
+* Brett
 * Martin
 * Matt
 * Thabo
