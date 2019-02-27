@@ -28,6 +28,9 @@
 | Version 7 release: <ul><li>Updated Bootstrap mediator including Docker Framework</li><li>Developed Mapping Mediator Released and available on GitHub</li><li>Presentation to OpenHIE IOL community of the new mediator and call for trial implementations.</li><li>Updated community documentation for the OpenHIM made primarily in the [OpenHIM doc pages](http://openhim.readthedocs.io)</li><li>Modernization of certs packages</li> </ul> | Jembi | July - Dec 2019 | Not Started |   |
 
 ---
+## Prensentations
+
+---
 
 ## Reference materials
 * <http://openhim.org>
