@@ -30,7 +30,7 @@
 ---
 ## Prensentations
 
-*<https://docs.google.com/presentation/d/19bQkti8toDgg_VI2nzPkkSoAPXs2uafMZCw0TN0MJGw/edit?usp=sharing>
+* <https://docs.google.com/presentation/d/19bQkti8toDgg_VI2nzPkkSoAPXs2uafMZCw0TN0MJGw/edit?usp=sharing>
 ---
 
 ## Reference materials
