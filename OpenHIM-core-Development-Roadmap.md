@@ -23,8 +23,8 @@
 
 | Milestone | Owner | Planned Delivery Time | Status | Notes |
 | --- | --- | --- | --- | --- |
-| Version 5 release: <ul> <li> Strengthening of the OpenHIM </li> <li> Upgrade of core dependencies </li> <li> Upgrade of console dependencies </li> <li> Bug fixes </li> <li> Draft roadmap available on the [Openhim.org](http://openhim.org) website and GitHub repository </li> </ul> | Jembi | Nov 2018 - Jan 2019 | In Progress |   |
-| Version 6 release: <ul><li>Documentation release</li><li>How to guides</li><li>Updated workflows</li><li> Routing Engine productization</li><li> Updated release notes on GitHub detailing changes to the code</li></ul> | Jembi | Feb - June 2019 | Not Started |   |
+| Version 5 release: <ul> <li> Strengthening of the OpenHIM </li> <li> Upgrade of core dependencies </li> <li> Upgrade of console dependencies </li> <li> Bug fixes </li> <li> Draft roadmap available on the [Openhim.org](http://openhim.org) website and GitHub repository </li> </ul> | Jembi | Nov 2018 - Jan 2019 | Complete |   |
+| Version 6 release: <ul><li>Documentation release</li><li>How to guides</li><li>Updated workflows</li><li> Routing Engine productization</li><li> Updated release notes on GitHub detailing changes to the code</li></ul> | Jembi | Feb - June 2019 | In Progress |   |
 | Version 7 release: <ul><li>Updated Bootstrap mediator including Docker Framework</li><li>Developed Mapping Mediator Released and available on GitHub</li><li>Presentation to OpenHIE IOL community of the new mediator and call for trial implementations.</li><li>Updated community documentation for the OpenHIM made primarily in the [OpenHIM doc pages](http://openhim.readthedocs.io)</li><li>Modernization of certs packages</li> </ul> | Jembi | July - Dec 2019 | Not Started |   |
 
 ---
