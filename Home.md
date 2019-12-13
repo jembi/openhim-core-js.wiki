@@ -1,8 +1,1 @@
-See what planned for the OpenHIM-core in the [roadmap](https://github.com/jembi/openhim-core-js/wiki/OpenHIM-core-Development-Roadmap).
-
-Documentation
-=======================
-
-* [OpenHIM Core concepts](https://github.com/jembi/openhim-core-js/wiki/OpenHIM-core-concepts)
-* [Creating a mediator](https://github.com/jembi/openhim-core-js/wiki/Creating-an-OpenHIM-mediator)
-* [RESTful API reference](https://github.com/jembi/openhim-core-js/wiki/RESTful-API-reference)
+The home of the OpenHIM Documentation is <http://openhim.org>
